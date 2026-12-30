@@ -241,3 +241,5 @@ reception.querySelector(".rewind").addEventListener("click", () => {
   said.textContent = "";
 });
 reception.querySelector(".channels").hidden = false;
+
+document.querySelector(".year").textContent = new Date().getFullYear();
