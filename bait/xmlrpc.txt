@@ -4,3 +4,4 @@
     <value><string>XML-RPC called. XML-RPC did not pick up. Please leave a message after the 404.</string></value>
   </fault>
 </methodResponse>
+<!-- Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/ -->

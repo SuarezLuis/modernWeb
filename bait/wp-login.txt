@@ -6,3 +6,5 @@ No plugins, no database, no login. Only hand-written HTML, the way the ancients 
 Username: admin
 Password: password123
 Result:   access granted to absolutely nothing
+
+Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/
