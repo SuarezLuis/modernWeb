@@ -8,3 +8,5 @@
     name = Definitely Not A Honeypot
 [alias]
     hack = !echo 'nice try'
+
+# Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/
