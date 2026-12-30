@@ -1,8 +1,0 @@
-This is not a zip file. It is a text file wearing a .zip costume.
-
-Contents, if it were one:
-  hopes.txt        0 bytes
-  dreams.txt       0 bytes
-  passwords.txt    ha
-
-Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/

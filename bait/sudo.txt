@@ -1,5 +1,0 @@
-[sudo] password for visitor:
-visitor is not in the sudoers file. This incident will be reported.
-(To nobody. It is a text file.)
-
-Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/

@@ -1,3 +1,0 @@
-ref: refs/heads/you-have-no-power-here
-
-# Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/
