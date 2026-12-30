@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<methodResponse>
+  <fault>
+    <value><string>XML-RPC called. XML-RPC did not pick up. Please leave a message after the 404.</string></value>
+  </fault>
+</methodResponse>

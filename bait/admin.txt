@@ -1,0 +1,9 @@
+ADMIN PANEL
+
+Congratulations, you are now the administrator of this text file.
+
+Your permissions:
+  [x] Read this sentence
+  [ ] Literally anything else
+
+Please take your responsibilities seriously.

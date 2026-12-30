@@ -1,0 +1,4 @@
+# Backup of the secrets, in case you lost the first fake ones.
+DB_PASSWORD=still-fake
+LAST_BACKUP=sometime-between-the-dawn-of-time-and-lunch
+RESTORE_TESTED=lol
