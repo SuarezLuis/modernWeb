@@ -1,0 +1,7 @@
+{
+  "secret": "there is no secret",
+  "realSecret": "there is no real secret either",
+  "debug": false,
+  "hackerDetected": true,
+  "recommendedAction": "go outside"
+}
