@@ -1,0 +1,10 @@
+/* TEAM */
+Engineer: Luis Suarez, Austin, Texas
+Coffee supplier: undisclosed
+RC plane test pilot: also Luis
+
+/* SITE */
+Built with: HTML, CSS, a little JavaScript and no framework
+Frameworks harmed: 0
+
+Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/

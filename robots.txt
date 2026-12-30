@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /super-secret-do-not-enter/
 Sitemap: https://www.suarezluis.com/sitemap.xml
