@@ -37,3 +37,13 @@ Paths that bots commonly probe answer with a joke. Nothing in them is real. Each
 | Database tools | `/phpmyadmin/`, `/adminer.php` |
 | Leftover files | `/config.json`, `/backup.zip`, `/backup.sql`, `/database.sql` |
 | Admin pages | `/admin`, `/administrator`, `/login` |
+
+## The `bait/` folder
+
+It holds one small HTML page per joke, named for what the probing bots take. Visitors never see the folder name: `_redirects` maps each public address to a page, so `/sudo` shows `bait/sudo.html`.
+
+To add a joke:
+
+1. Copy an existing page in `bait/`, such as `bait/sudo.html`, and change its title and text. Keep the `console.js` script tag.
+2. Add a line to `_redirects`, for example `/secrets  /bait/secrets  200` (no `.html`).
+3. Keep every value obviously fake, then list the new path above.
