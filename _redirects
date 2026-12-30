@@ -19,3 +19,7 @@
 /admin/            /bait/admin.txt           200
 /administrator     /bait/admin.txt           200
 /login             /bait/admin.txt           200
+/super-secret-do-not-enter   /bait/secret.txt  200
+/super-secret-do-not-enter/  /bait/secret.txt  200
+/sudo              /bait/sudo.txt            200
+/coffee            /bait/coffee.txt          200

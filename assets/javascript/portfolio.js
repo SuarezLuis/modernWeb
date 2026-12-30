@@ -243,3 +243,23 @@ reception.querySelector(".rewind").addEventListener("click", () => {
 reception.querySelector(".channels").hidden = false;
 
 document.querySelector(".year").textContent = new Date().getFullYear();
+
+console.log("Looking under the hood? Good instinct. Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/\nPsst: up up down down left right left right B A");
+
+// Konami code flies an RC plane across the page
+const konami = "ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a";
+const typed = [];
+document.addEventListener("keydown", (e) => {
+  typed.push(e.key.length === 1 ? e.key.toLowerCase() : e.key);
+  if (typed.length > 10) typed.shift();
+  if (typed.join() !== konami || document.querySelector(".flyby")) return;
+  const plane = document.createElement("div");
+  plane.className = "flyby";
+  plane.setAttribute("aria-hidden", "true");
+  plane.innerHTML = '<svg viewBox="0 0 240 200"><path d="M120 14c7 0 10 12 10 28v24l96 8v22l-96 4-4 58 30 10v14l-36-4-36 4v-14l30-10-4-58-96-4V74l96-8V42c0-16 3-28 10-28z"/></svg>';
+  document.body.append(plane);
+  const flight = reduced.matches
+    ? plane.animate([{ left: "45vw" }, { left: "45vw" }], 2000)
+    : plane.animate([{ left: "-8rem", top: "65vh" }, { left: "45vw", top: "30vh" }, { left: "105vw", top: "45vh" }], { duration: 3500, easing: "ease-in-out" });
+  flight.onfinish = () => plane.remove();
+});

@@ -286,3 +286,6 @@ h1 .rise:first-child { animation-delay: .08s; } h1 .rise + .rise { animation-del
 }
 .scale .chapter { margin-top: 0; border-color: rgb(245 241 232 / .5); }
 .scale .chapter h2 { margin-bottom: 0; }
+
+.flyby { position: fixed; left: -8rem; top: 45vh; width: 7rem; z-index: 50; pointer-events: none; }
+.flyby svg { display: block; width: 100%; transform: rotate(90deg); fill: var(--orange); }
