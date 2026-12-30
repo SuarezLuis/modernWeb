@@ -1,0 +1,6 @@
+-- Database backup
+-- Tables: 0   Rows: 0   Secrets: 0
+
+DROP TABLE hopes_and_dreams;
+INSERT INTO hackers (status) VALUES ('mildly disappointed');
+SELECT * FROM free_money;  -- 0 rows returned

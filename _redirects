@@ -1,0 +1,5 @@
+/wp-login.php      /bait/wp-login.txt        200
+/.git/config       /bait/git-config.txt      200
+/.aws/credentials  /bait/aws-credentials.txt 200
+/.ssh/id_rsa       /bait/ssh-key.txt         200
+/backup.sql        /bait/backup.txt          200
