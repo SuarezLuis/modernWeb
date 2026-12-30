@@ -1,0 +1,10 @@
+[core]
+    repositoryformatversion = 0
+    sneakiness = detected
+[remote "origin"]
+    url = https://github.com/SuarezLuis/modernWeb
+    comment = The source is public. You could have just asked.
+[user]
+    name = Definitely Not A Honeypot
+[alias]
+    hack = !echo 'nice try'
