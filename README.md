@@ -14,7 +14,7 @@ The joke routes, the 404 page and the custom header come from Cloudflare (`_redi
 
 | What | How to find it |
 |---|---|
-| Console message | Open the browser's developer tools on the home page |
+| Console message | Open the browser's developer tools on any page |
 | Source comment | View the home page source |
 | RC plane flyby | On the home page, type ↑ ↑ ↓ ↓ ← → ← → B A |
 | robots.txt trap | Read [`/robots.txt`](https://www.suarezluis.com/robots.txt), then visit [the one place it says not to](https://www.suarezluis.com/super-secret-do-not-enter/) |
@@ -26,7 +26,7 @@ The joke routes, the 404 page and the custom header come from Cloudflare (`_redi
 
 ## Jokes for scanners
 
-Paths that bots commonly probe answer with a joke. Nothing in them is real. The text lives in `bait/` (and `.env`), and the routes are in `_redirects`.
+Paths that bots commonly probe answer with a joke. Nothing in them is real. Each is a small HTML page in `bait/` that looks like a text file, and the routes are in `_redirects`.
 
 | Pretends to be | Paths |
 |---|---|

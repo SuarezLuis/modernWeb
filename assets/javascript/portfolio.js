@@ -244,8 +244,6 @@ reception.querySelector(".channels").hidden = false;
 
 document.querySelector(".year").textContent = new Date().getFullYear();
 
-console.log("Looking under the hood? Good instinct. Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/\nPsst: up up down down left right left right B A");
-
 // Konami code flies an RC plane across the page
 const konami = "ArrowUp,ArrowUp,ArrowDown,ArrowDown,ArrowLeft,ArrowRight,ArrowLeft,ArrowRight,b,a";
 const typed = [];

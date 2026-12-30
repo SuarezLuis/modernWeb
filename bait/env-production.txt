@@ -1,7 +1,0 @@
-# The PRODUCTION secrets. Extra secret. Very production.
-NODE_ENV=production
-DB_PASSWORD=same-as-the-other-one-but-shouted
-COFFEE_LEVEL=critical
-DEPLOY_ON_FRIDAY=absolutely-not
-
-# Hiring instead of hacking? https://www.linkedin.com/in/suarez-luis/
