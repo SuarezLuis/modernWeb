@@ -1,91 +1,302 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-  <!-- reset css -->
-  <link rel="stylesheet" href="assets/css/reset.css" />
-  <!-- styles.css -->
-  <link rel="stylesheet" href="assets/css/styles.css" />
-  <!-- Favicon link -->
-  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
-  <!-- jQuery CDN -->
-  <script src="https://code.jquery.com/jquery-3.3.1.min.js"
-    integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
-  <!-- Font Awesome CDN -->
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.2.0/css/all.css"
-    integrity="sha384-hWVjflwFxL6sNzntih27bfxkr27PmbbK/iSvJ+a4+0owXq79v+lsFkW54bOGbiDQ" crossorigin="anonymous" />
-
-  <!-- Global Site Tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-116857534-1"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Luis Suarez | Staff Software Engineer · Production AI and Architecture</title>
+  <meta name="description" content="Luis Suarez is a Staff Software Engineer at Otto in Austin, Texas: applied AI and conversational agents, system architecture, full-stack and distributed systems, cloud infrastructure and technical leadership.">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://www.suarezluis.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.suarezluis.com/">
+  <meta property="og:title" content="Luis Suarez | Staff Software Engineer">
+  <meta property="og:description" content="Building intelligent systems that hold up in production.">
+  <meta property="og:image" content="https://www.suarezluis.com/assets/img/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/portfolio.css">
+  <script src="assets/javascript/portfolio.js" defer></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Luis Suarez","url":"https://www.suarezluis.com/","jobTitle":"Staff Software Engineer","worksFor":{"@type":"Organization","name":"Otto"},"address":{"@type":"PostalAddress","addressLocality":"Austin","addressRegion":"TX"},"sameAs":["https://github.com/SuarezLuis","https://www.linkedin.com/in/suarez-luis/"]}
+  </script>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-NDN2RBVLZB"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag() {
-      dataLayer.push(arguments);
-    }
+    function gtag() { dataLayer.push(arguments); }
     gtag("js", new Date());
-
-    gtag("config", "UA-116857534-1");
+    gtag("config", "G-NDN2RBVLZB");
   </script>
-  <title>Luis Suarez</title>
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<body id="bg-img">
-  <header>
-    <div class="menu-btn">
-      <div class="btn-line"></div>
-      <div class="btn-line"></div>
-      <div class="btn-line"></div>
+  <header class="header">
+    <div class="sheet header-row">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v7M4 19v-3h16v3M12 12v4"/><path d="M9.5 1.5h5v5h-5zM1.5 18h5v5h-5zM17.5 18h5v5h-5z"/><path class="core" d="M8 9h8v7H8z"/></svg>
+        <span>Luis Suarez</span>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav">Index</button>
+      <nav id="nav" aria-label="Main">
+        <a href="#work">AI systems</a>
+        <a href="#platform">Platform</a>
+        <a href="#projects">Projects</a>
+        <a href="#career">Career</a>
+        <a href="#about">About</a>
+        <span class="nav-line" aria-hidden="true"></span>
+      </nav>
     </div>
-
-    <nav class="menu">
-      <div class="menu-branding">
-        <div class="portrait"></div>
-      </div>
-      <ul class="menu-nav">
-        <li class="nav-item current">
-          <a href="index.html" class="nav-link">
-            Home
-          </a>
-        </li>
-        <li class="nav-item">
-          <a href="about.html" class="nav-link">
-            Who am I?
-          </a>
-        </li>
-        <li class="nav-item">
-          <a href="work.html" class="nav-link">
-            My work
-          </a>
-        </li>
-      </ul>
-    </nav>
   </header>
 
-  <main id="home">
-    <h1 class="lg-heading">
-      Luis
-      <span class="text-secondary">Suárez</span>
-    </h1>
-    <h2 class="sm-heading">
-      Developer, Programmer, US ARMY Veteran
-    </h2>
-    <div class="icons">
-      <a href="https://www.linkedin.com/in/suarez-luis/" target="blank">
-        <i class="fab fa-linkedin fa-2x"></i>
-      </a>
-      <a href="https://github.com/suarezluis" target="blank">
-        <i class="fab fa-github fa-2x"></i>
-      </a>
-      <a href="https://codepen.io/suarezluis/" target="blank">
-        <i class="fab fa-codepen fa-2x"></i>
-      </a>
-    </div>
+  <main id="main">
+    <section class="hero sheet" id="top" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <h1 id="hero-name"><span class="rise">Luis</span> <span class="rise">Suarez<i>.</i></span></h1>
+        <p class="title rise">Staff Software Engineer at Otto</p>
+        <p class="headline rise">Building <em>intelligent systems</em> that hold up in production.</p>
+        <p class="lead rise">Applied AI and conversational agents, system architecture, full-stack and distributed systems, cloud infrastructure, production reliability and technical leadership. Austin, Texas.</p>
+        <p class="actions rise">
+          <a class="button" href="#work">Selected work <span aria-hidden="true">↓</span></a>
+          <a class="textlink" href="https://github.com/SuarezLuis">GitHub</a>
+          <a class="textlink" href="https://www.linkedin.com/in/suarez-luis/">LinkedIn</a>
+        </p>
+      </div>
+
+      <figure class="arch">
+        <div class="arch-board">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="cloud-frame" x="3" y="21" width="94" height="74"/>
+            <path data-edge="apps-api" d="M50 9V31"/><path data-edge="api-agent" d="M50 31V54"/><path data-edge="agent-tools" d="M50 54V66H27V77"/><path data-edge="tools-data" d="M27 77H73"/>
+          </svg>
+          <div role="group" aria-label="Architecture components">
+            <button type="button" class="node " data-node="apps" style="--x:50;--y:9;--i:0" data-info="Web and mobile applications, where a request starts and the answer lands."><b>Applications</b><small>web · mobile</small></button>
+            <button type="button" class="node " data-node="api" style="--x:50;--y:31;--i:1" data-info="The contract between applications and everything behind them."><b>API layer</b><small>services</small></button>
+            <button type="button" class="node agent" data-node="agent" style="--x:50;--y:54;--i:4" data-info="Reads the request, picks a tool, and turns what comes back into an answer."><b>AI agent</b><small>decide · act</small></button>
+            <button type="button" class="node half" data-node="tools" style="--x:27;--y:77;--i:2" data-info="Defined actions an agent is allowed to call."><b>Tools</b><small>typed actions</small></button>
+            <button type="button" class="node half" data-node="data" style="--x:73;--y:77;--i:3" data-info="The system of record the tools read from."><b>Data</b><small>records</small></button>
+            <button type="button" class="node cloud" data-node="cloud" style="--x:50;--y:95;--i:3" data-info="Where the services run, and where they are monitored."><b>Cloud infrastructure</b><small>AWS</small></button>
+          </div>
+          <i class="packet" aria-hidden="true"></i>
+        </div>
+        <div class="arch-controls" hidden>
+          <button type="button" class="button run">Run an agent</button>
+          <button type="button" class="textlink reset">Reset</button>
+          <p class="readout" aria-live="polite">Run the agent, or select a component.</p>
+        </div>
+        <figcaption><span>Fig. 1 · Illustrative model</span><span>Fictional data</span></figcaption>
+      </figure>
+
+      <ul class="ledger">
+        <li><b>Staff</b> Software Engineer, 8+ years in software</li>
+        <li><b>No. 2</b> engineer at Otto, a startup I helped grow</li>
+        <li><b>AWS</b> Certified AI Practitioner</li>
+        <li><b>U.S. Army</b> veteran and former Sergeant</li>
+      </ul>
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <header class="sheet chapter">
+        <p class="folio">§ 1</p>
+        <h2 id="work-title">Applied AI Systems</h2>
+      </header>
+
+      <article class="scribe sheet" aria-labelledby="case-scribe">
+        <div class="case-head">
+          <p class="kicker">Scribe · Otto</p>
+          <h3 id="case-scribe">From a spoken visit to <em>clinical documentation.</em></h3>
+          <p>I personally designed and implemented the overall system architecture, connecting audio capture, speech processing, asynchronous work and LLM-generated documentation to web and mobile applications.</p>
+          <p>Designed for reliable recording delivery across web and mobile, with an emphasis on recovering interrupted work and producing trustworthy clinical documentation.</p>
+        </div>
+        <figure class="morph">
+          <div class="morph-stage">
+            <canvas aria-hidden="true"></canvas>
+            <ol class="stages">
+              <li>
+                <svg viewBox="0 0 80 40" aria-hidden="true"><path d="M2 20h8l3-9 4 20 5-28 5 34 5-25 4 15 4-7h6l3-5 4 11 4-6h21"/></svg>
+                <b>Audio capture</b><small>record and upload</small>
+              </li>
+              <li>
+                <svg viewBox="0 0 80 40" aria-hidden="true"><path d="M4 8h60M4 16h72M4 24h48M4 32h66"/></svg>
+                <b>Speech processing</b><small>transcription</small>
+              </li>
+              <li>
+                <svg viewBox="0 0 80 40" aria-hidden="true"><path d="M4 12h16v16H4zM32 12h16v16H32zM60 12h16v16H60zM20 20h12M48 20h12"/></svg>
+                <b>Processing</b><small>asynchronous, on AWS</small>
+              </li>
+              <li>
+                <svg viewBox="0 0 80 40" aria-hidden="true"><path d="M14 2h52v36H14z"/><path class="hot" d="M21 10h18M21 22h14"/><path d="M21 16h38M21 28h38M21 33h26"/></svg>
+                <b>Clinical documentation</b><small>LLM-generated</small>
+              </li>
+            </ol>
+          </div>
+          <figcaption><span>Fig. 2 · From sound to documentation, on web and mobile</span><span>Simplified, not an internal architecture diagram</span></figcaption>
+        </figure>
+        <h4 class="subhead">Engineering challenges I worked on</h4>
+        <dl class="decisions">
+          <div class="reveal"><dt>Reliable audio delivery</dt><dd>A recorded visit should arrive, even when conditions are poor.</dd></div>
+          <div class="reveal"><dt>Resilient asynchronous processing</dt><dd>Interrupted work should be recoverable, not silently lost.</dd></div>
+          <div class="reveal"><dt>Mobile recording reliability</dt><dd>Phones interrupt apps, so recovery is part of recording.</dd></div>
+          <div class="reveal"><dt>Responsible retry handling</dt><dd>A retry should aid recovery without creating new problems.</dd></div>
+          <div class="reveal"><dt>AI-generated documentation quality</dt><dd>Notes need to be accurate and complete enough to trust.</dd></div>
+        </dl>
+      </article>
+
+      <article class="reception sheet" aria-labelledby="reception-title">
+        <p class="kicker">AI Receptionist · Otto</p>
+        <h3 id="reception-title">Architecture for <em>voice and SMS</em> conversations.</h3>
+        <p>I own the SMS conversational agent and its architecture: context and persistence, response decisions, tool and API integration, the management interface and human handoff.</p>
+        <p>Voice implementation is collaborative, and another engineer started it. I made the architectural decisions for the context voice and SMS share.</p>
+          <div class="channels" role="group" aria-label="Choose a channel" hidden>
+            <button type="button" data-channel="voice">Voice</button>
+            <button type="button" data-channel="sms">SMS</button>
+            <button type="button" class="textlink rewind">Reset</button>
+          </div>
+          <ol class="flow">
+            <li><b>Incoming</b><span>Voice call or SMS</span></li>
+            <li><b>Conversational AI</b><span>Decides how to respond</span></li>
+            <li><b>Tools and APIs</b><span>Looks things up, takes actions</span></li>
+            <li><b>Shared context</b><span>Persists across voice and SMS</span></li>
+            <li><b>Human handoff</b><span>Staff take over when needed</span></li>
+          </ol>
+          <p class="said" aria-live="polite"></p>
+          <p class="fine">Conceptual illustration with fictional data.</p>
+      </article>
+    </section>
+
+    <section class="scale" id="platform" aria-labelledby="platform-title">
+      <div class="sheet">
+        <header class="chapter"><p class="folio">§ 2</p>
+        <h2 id="platform-title">Platform Engineering</h2></header>
+        <dl class="owned">
+          <div class="reveal"><dt>Security remediation</dt><dd class="scope">30 repositories</dd><dd>I designed the remediation approach, implemented fixes and coordinated engineers.</dd></div>
+          <div class="reveal"><dt>GraphQL modernization</dt><dd class="scope">Direction and delivery</dd><dd>Led the GraphQL modernization effort, guiding technical decisions and coordinating implementation across the engineering team while maintaining production reliability.</dd></div>
+          <div class="reveal"><dt>Production reliability</dt><dd class="scope">Improvements and incidents</dd><dd>I owned reliability improvements and led production incident investigations.</dd></div>
+        </dl>
+        <p class="alongside">Day to day, that leadership means designing architectures other engineers implement, reviewing and approving technical designs, guiding and mentoring engineers, coordinating migrations and making platform-level decisions.</p>
+      </div>
+    </section>
+
+    <section class="results sheet" id="results" aria-labelledby="results-title">
+      <header class="chapter">
+        <p class="folio">§ 3</p>
+        <h2 id="results-title">Measurable Results</h2>
+      </header>
+      <p class="intro">At RoadVantage I designed and primarily implemented payment automation.</p>
+      <div class="numbers reveal">
+        <p><span>Payment processing, from approximately</span><b class="from">24<i>h</i></b></p>
+        <p><span>to under</span><b>1<i>h</i></b></p>
+        <p><b>80<i>%</i></b><span>reduction in the staffing required for that payment workflow</span></p>
+      </div>
+      <p class="aside">I also delivered a customer-facing mobile application there.</p>
+    </section>
+
+    <section class="beyond sheet" id="projects" aria-labelledby="projects-title">
+      <header class="chapter">
+        <p class="folio">§ 4</p>
+        <h2 id="projects-title">Independent Projects</h2>
+      </header>
+      <article class="flagship reveal">
+        <div>
+          <p class="kicker">Flagship project</p>
+          <h3>LANscape</h3>
+          <p>Network monitoring with AI-assisted diagnostics and local model support.</p>
+          <p class="links"><a href="https://lanscape.org">Website<span class="sr"> for LANscape</span></a><a href="https://github.com/SuarezLuis/lanscape">Source<span class="sr"> for LANscape</span></a></p>
+        </div>
+        <svg viewBox="0 0 320 200" aria-hidden="true">
+          <path d="M160 100 52 40M160 100 268 40M160 100 40 150M160 100 280 150M160 100V180M160 100V22"/>
+          <path d="M34 26h36v28H34zM250 26h36v28h-36zM22 136h36v28H22zM262 136h36v28h-36zM146 168h28v24h-28zM146 8h28v24h-28z"/>
+          <circle class="ring" cx="160" cy="100" r="42"/><path class="core" d="M138 82h44v36h-44z"/>
+        </svg>
+      </article>
+      <ul class="others">
+        <li class="reveal"><h4>Home AI lab</h4><p>Nine AI agents combining cloud models from OpenAI, Claude and Grok with local models through Ollama. They handle upkeep, publishing, media monitoring and a household dashboard.</p></li>
+        <li class="reveal"><h4>Family Wall</h4><p>Household information dashboard.</p><p class="links"><a href="https://github.com/SuarezLuis/family-wall">Source<span class="sr"> for Family Wall</span></a></p></li>
+        <li class="reveal"><h4>Della Climate</h4><p>Sensor-driven climate control.</p><p class="links"><a href="https://github.com/SuarezLuis/della-climate">Source<span class="sr"> for Della Climate</span></a></p></li>
+        <li class="reveal"><h4>Mailto Generator</h4><p>Web utility for creating mailto links.</p><p class="links"><a href="https://www.mailtogenerator.com/">Open<span class="sr"> Mailto Generator</span></a><a href="https://github.com/SuarezLuis/mailto-generator">Source<span class="sr"> for Mailto Generator</span></a></p></li>
+      </ul>
+    </section>
+
+    <section class="sheet" id="career" aria-labelledby="career-title">
+      <header class="chapter">
+        <p class="folio">§ 5</p>
+        <h2 id="career-title">Career</h2>
+      </header>
+      <ol class="career">
+        <li class="reveal">
+          <p class="years">2020 – now</p>
+          <div><h3>Otto <small>formerly TeleVet</small></h3><p class="role">Staff Software Engineer</p>
+          <p>Joined in February 2020 as employee #2 and engineer #2. Promoted to Staff Software Engineer in August 2026. Hands-on architecture, implementation, technical leadership and production ownership.</p></div>
+        </li>
+        <li class="reveal">
+          <p class="years">2018 – 2020</p>
+          <div><h3>RoadVantage</h3><p class="role">Applications Developer</p>
+          <p>Payment automation and customer-facing mobile application delivery.</p></div>
+        </li>
+        <li class="reveal">
+          <p class="years">2010 – 2016</p>
+          <div><h3>U.S. Army</h3><p class="role">Sergeant</p>
+          <p>Led and trained soldiers, with a deployment to Afghanistan.</p></div>
+        </li>
+      </ol>
+      <p class="stack">TypeScript · React · Next.js · Node.js · Python · GraphQL · PostgreSQL · React Native · AWS</p>
+    </section>
+
+    <section class="sheet" id="about" aria-labelledby="about-title">
+      <header class="chapter">
+        <p class="folio">§ 6</p>
+        <h2 id="about-title">About</h2>
+      </header>
+      <div class="about">
+        <p class="pull reveal">Engineer, veteran, and lifelong builder.</p>
+        <figure class="portrait reveal">
+          <img src="assets/img/portrait.jpg" width="253" height="253" loading="lazy" alt="Luis Suarez saluting in U.S. Army uniform">
+          <figcaption><span>Sergeant, U.S. Army</span></figcaption>
+        </figure>
+        <div class="story reveal">
+          <p>I was programming and doing systems engineering before I joined the Army.</p>
+          <p>As a Sergeant I led and trained soldiers and deployed to Afghanistan. I also enjoy teaching, and have been an Instructional Assistant at the University of Texas at Austin Coding Boot Camp.</p>
+        </div>
+        <figure class="hobbies reveal">
+          <svg viewBox="0 0 240 200" aria-hidden="true">
+            <path d="M120 14c7 0 10 12 10 28v24l96 8v22l-96 4-4 58 30 10v14l-36-4-36 4v-14l30-10-4-58-96-4V74l96-8V42c0-16 3-28 10-28z"/>
+            <path class="hot" d="M96 16h48M14 96h62M164 96h62M100 178h40"/>
+            <path class="dim" d="M14 196h212M14 191v10M226 191v10"/>
+          </svg>
+          <figcaption><span>Off the clock</span></figcaption>
+          <ul>
+            <li>Building and flying RC planes</li>
+            <li>Flying FPV drones</li>
+            <li>Electronics and Raspberry Pi</li>
+            <li>Running local AI models and home servers</li>
+          </ul>
+        </figure>
+        <div class="education reveal">
+          <h3>Education and certification</h3>
+          <ul>
+            <li><b>AWS Certified AI Practitioner</b><span>Amazon Web Services</span></li>
+            <li><b>Associate of Science, Computer Science</b><span>Austin Community College</span></li>
+            <li><b>Full-Stack Web Development Certificate</b><span>University of Texas at Austin</span></li>
+            <li><b>Bachelor's Degree, Civil Engineering</b><span>Universidad Católica Boliviana</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <script src="assets/javascript/main.js"></script>
+  <footer class="footer">
+    <div class="sheet">
+      <p class="sign">Let's build something that <em>holds up.</em></p>
+      <p class="actions">
+        <a class="button" href="https://www.linkedin.com/in/suarez-luis/">Connect on LinkedIn</a>
+        <a class="textlink" href="https://github.com/SuarezLuis">GitHub</a>
+        <a class="textlink" href="#top">Back to top</a>
+      </p>
+      <p class="colophon">© 2026 Luis Suarez · Austin, Texas</p>
+    </div>
+  </footer>
 </body>
-
 </html>
