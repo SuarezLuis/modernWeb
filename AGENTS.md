@@ -10,7 +10,7 @@ Personal site of Luis Suarez (spelled "Suarez", no accent, never "L. Suarez"), l
 - Cloudflare Pages, project `modernweb` (`modernweb-3cc.pages.dev`). Merging to `master` publishes within a minute or two.
 - The domain sends no email: SPF, DKIM and DMARC records on Cloudflare reject everything. Change them before ever sending from it.
 - Domain registered at Namecheap, DNS on Cloudflare. A Cloudflare redirect rule sends `suarezluis.com` to `www`.
-- Moved off GitHub Pages on 2026-12-30 because its deploys stayed queued with no runner. `CNAME` and `.nojekyll` are leftovers from it.
+- Moved off GitHub Pages on 2026-12-30 because its deploys stayed queued with no runner. GitHub Pages is now disabled.
 
 ## Layout
 
@@ -36,4 +36,4 @@ Personal site of Luis Suarez (spelled "Suarez", no accent, never "L. Suarez"), l
 ## Open items (2026-12-30)
 
 - Waiting on hpcalc.org to move the owner's author account to a current email.
-- GitHub Pages is still enabled on the repo and can be turned off; a support ticket about the stuck deploys is open.
+- A GitHub support ticket about the stuck Pages deploys was filed; Pages deploys later recovered.
